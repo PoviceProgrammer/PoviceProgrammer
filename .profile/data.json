@@ -1,5 +1,5 @@
 {
- "key": "aaf59d60",
+ "key": "9330583f",
  "stars": 14,
  "contributions": 192,
  "repos": 4,
@@ -120,9 +120,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
