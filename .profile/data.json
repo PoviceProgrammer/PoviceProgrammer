@@ -1,6 +1,6 @@
 {
- "key": "fdcd3c7e",
- "stars": 16,
+ "key": "b3fbe200",
+ "stars": 17,
  "contributions": 194,
  "repos": 4,
  "followers": 3,
@@ -126,7 +126,7 @@
    "url": "https://github.com/PoviceProgrammer/NeDotify",
    "text": "Музыкальный плеер для Windows: локальная библиотека, онлайн-источники, тексты песен и два стиля интерфейса.",
    "fork": false,
-   "stars": 11,
+   "stars": 12,
    "language": "Python",
    "topics": [
     "music-player",
