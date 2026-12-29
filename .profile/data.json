@@ -1,5 +1,5 @@
 {
- "key": "847157be",
+ "key": "43b3dc9e",
  "stars": 17,
  "contributions": 194,
  "repos": 4,
@@ -130,8 +130,8 @@
  "pins": [],
  "all": [
   {
-   "name": "NeDotify",
-   "url": "https://github.com/PoviceProgrammer/NeDotify",
+   "name": "Soneth",
+   "url": "https://github.com/PoviceProgrammer/Soneth",
    "text": "Музыкальный плеер для Windows: локальная библиотека, онлайн-источники, тексты песен и два стиля интерфейса.",
    "fork": false,
    "stars": 12,
