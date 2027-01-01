@@ -1,6 +1,6 @@
 {
- "key": "24ed0323",
- "stars": 17,
+ "key": "9490a683",
+ "stars": 18,
  "contributions": 194,
  "repos": 4,
  "followers": 3,
@@ -160,7 +160,7 @@
    "url": "https://github.com/PoviceProgrammer/NeDotify-Android",
    "text": "Музыкальный плеер для Android: локальная медиатека, онлайн-источники, рекомендации и тексты песен.",
    "fork": false,
-   "stars": 5,
+   "stars": 6,
    "language": "HTML",
    "topics": [
     "android",
